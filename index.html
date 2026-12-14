@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一個網站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="#home">我的網站</a>
+      <button id="themeButton" class="theme-button" type="button">切換深色模式</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <p class="eyebrow">HTML · CSS · JavaScript</p>
+      <h1>你好，我是王傳說</h1>
+      <p class="intro">這是我製作的第一個網頁。我正在學習如何用程式打造漂亮又實用的網站。</p>
+      <div class="hero-actions">
+        <button id="helloButton" class="primary-button" type="button">按我打招呼</button>
+        <a class="secondary-button" href="#about">了解更多</a>
+      </div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section id="about" class="container cards-section">
+      <h2>我正在學習</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">🏗️</div>
+          <h3>HTML</h3>
+          <p>建立網頁的結構，例如標題、段落、圖片和按鈕。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎨</div>
+          <h3>CSS</h3>
+          <p>設計網頁的顏色、版面、字型與響應式效果。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>讓網頁可以回應點擊、計算資料和執行互動功能。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container counter-section">
+      <h2>點擊計數器</h2>
+      <p>你已經點擊按鈕 <strong id="count">0</strong> 次。</p>
+      <button id="countButton" class="primary-button" type="button">點擊增加</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 我的第一個網站</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
